@@ -1,7 +1,15 @@
 {
   "cards": [
     {
+      "id": "phoneremote-2026-11-29",
+      "imageUrl": "https://updates.potato.cam/cards/20261129-232056-phone-remote.jpg",
+      "title": "Phone remote",
+      "message": "Now you can control Potato Cam from your phone! Try it out!",
+      "audience": "all"
+    },
+    {
       "id": "affiliates-2026-11-26",
+      "disabled": true,
       "imageUrl": "https://updates.potato.cam/cards/20261126-173006-join-the-affiliate-program.jpg",
       "title": "Join the affiliate program!",
       "message": "You're already recommending it to your audience, why not earn 25% monthly commission when they sign up for a paid subscription?!",
