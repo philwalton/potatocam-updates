@@ -1,6 +1,14 @@
 {
   "cards": [
     {
+      "id": "HolidayThanks-2026-12-20",
+      "imageUrl": "https://updates.potato.cam/cards/20261220-222423-happy-holidays.jpg",
+      "title": "Happy Holidays!",
+      "message": "Thank you everyone for your support this year! I'm so grateful for you. As a gift, I'm adding new lenses to the Free tier. If you haven't upgraded yet, please consider it. And if you have joined, I can tell you how much your support means to me. It's the only way I can keep doing this. Thanks again to all of you who are sharing the good word about Potato Cam!",
+      "expiresAt": "2026-12-31",
+      "audience": "all"
+    },
+    {
       "id": "phoneremote-2026-11-29",
       "imageUrl": "https://updates.potato.cam/cards/20261129-232056-phone-remote.jpg",
       "title": "Phone remote",
