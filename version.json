@@ -1,5 +1,5 @@
 {
-  "version": "1.5.1",
+  "version": "1.5.2",
   "url": "https://phillip1.gumroad.com/l/potatocam",
-  "notes": ""
+  "notes": "Automatic key color in OBS, support for more background colors, reorder and hide lenses, and a new free group: Default Face Filters."
 }
